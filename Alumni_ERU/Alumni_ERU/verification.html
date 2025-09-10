@@ -1,0 +1,222 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alumni Profile Verification</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+          rel="stylesheet" />
+    <link rel="icon" type="image/x-icon" href="resources/logo_bare.ico" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-main bg-gray-50 flex flex-col pt-24">
+    <!-- Navigation Bar -->
+    <nav class="bg-nav shadow-xl fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 w-full">
+            <div class="flex justify-between items-center w-full">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="https://lms.eru.edu.eg"
+                       class="flex items-center py-1 px-2 group">
+                        <img src="resources/logo_bare.png"
+                             alt="ERU Logo"
+                             class="h-20 w-20 transform transition-transform duration-300 group-hover:rotate-12" />
+                        <span class="font-bold text-white text-xl tracking-tight">Egyptian Russian University</span>
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="outline-none mobile-menu-button">
+                        <svg class="w-6 h-6 text-white"
+                             fill="none"
+                             stroke="currentColor"
+                             viewBox="0 0 24 24"
+                             xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+                <!-- Desktop Navbar -->
+                <div class="hidden md:flex space-x-4">
+                    <a href="dsh_brd.html"
+                       class="py-4 px-2 text-white hover:text-blue-200 transition duration-300 flex items-center">
+                        <i class="fas fa-tachometer-alt text-xl mr-1"></i>
+                        <span class="font-medium">Home</span>
+                    </a>
+                    <a href="#"
+                       class="py-4 px-2 text-white hover:text-blue-200 transition duration-300 flex items-center relative">
+                        <i class="fas fa-bell text-xl mr-1"></i>
+                        <span class="font-medium">Notifications</span>
+                        <span class="absolute top-2 right-0 bg-red-500 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">3</span>
+                    </a>
+                    <a href="index.aspx"
+                       class="py-4 px-2 text-white hover:text-red-300 transition duration-300 flex items-center">
+                        <i class="fas fa-sign-out-alt text-xl mr-1"></i>
+                        <span class="font-medium">Logout</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden mobile-menu mt-24">
+            <ul class="">
+                <li>
+                    <a href="dsh_brd.html"
+                       class="block text-sm px-2 py-4 hover:bg-blue-600 hover:text-white transition duration-300 flex items-center">
+                        <i class="fas fa-user-circle mr-2"></i> Home
+                    </a>
+                </li>
+                <li>
+                    <a href="#"
+                       class="block text-sm px-2 py-4 hover:bg-blue-600 hover:text-white transition duration-300 flex items-center">
+                        <i class="fas fa-bell mr-2"></i> Notifications
+                        <span class="ml-auto bg-red-500 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">3</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="index.aspx"
+                       class="block text-sm px-2 py-4 hover:bg-red-600 hover:text-white transition duration-300 flex items-center">
+                        <i class="fas fa-sign-out-alt mr-2"></i> Logout
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow flex items-center justify-center p-6 pt-6 min-h-screen">
+        <div class="w-full max-w-lg bg-white rounded-xl shadow-2xl overflow-hidden">
+            <div class="bg-banner py-8 px-8 text-center">
+                <h2 class="text-3xl font-bold text-white mb-2">
+                    Profile Verification
+                </h2>
+                <p class="text-indigo-100 mt-2 text-lg">
+                    Secure access to your alumni profile
+                </p>
+            </div>
+
+            <div class="p-10">
+                <div class="flex justify-center mb-8">
+                    <div class="bg-blue-100 p-5 rounded-full">
+                        <i class="fas fa-shield-alt text-blue-600 text-4xl"></i>
+                    </div>
+                </div>
+
+                <p class="text-gray-600 text-center mb-8 text-lg leading-relaxed">
+                    We've sent a 6-digit verification code to your registered email.
+                    Please enter it below to verify your identity.
+                </p>
+
+                <form id="ver_Form" class="space-y-6">
+                    <div class="space-y-3">
+                        <label for="verificationCode"
+                               class="block text-lg font-medium text-gray-700 text-center">
+                            Verification Code
+                        </label>
+                        <div class="flex space-x-3 justify-center">
+                            <input type="text"
+                                   maxlength="1"
+                                   class="w-16 h-16 text-center text-2xl border-2 border-gray-300 rounded-lg input-focus focus:border-indigo-500 focus:ring-indigo-500"
+                                   pattern="[0-9]" />
+                            <input type="text"
+                                   maxlength="1"
+                                   class="w-16 h-16 text-center text-2xl border-2 border-gray-300 rounded-lg input-focus focus:border-indigo-500 focus:ring-indigo-500"
+                                   pattern="[0-9]" />
+                            <input type="text"
+                                   maxlength="1"
+                                   class="w-16 h-16 text-center text-2xl border-2 border-gray-300 rounded-lg input-focus focus:border-indigo-500 focus:ring-indigo-500"
+                                   pattern="[0-9]" />
+                            <input type="text"
+                                   maxlength="1"
+                                   class="w-16 h-16 text-center text-2xl border-2 border-gray-300 rounded-lg input-focus focus:border-indigo-500 focus:ring-indigo-500"
+                                   pattern="[0-9]" />
+                            <input type="text"
+                                   maxlength="1"
+                                   class="w-16 h-16 text-center text-2xl border-2 border-gray-300 rounded-lg input-focus focus:border-indigo-500 focus:ring-indigo-500"
+                                   pattern="[0-9]" />
+                            <input type="text"
+                                   maxlength="1"
+                                   class="w-16 h-16 text-center text-2xl border-2 border-gray-300 rounded-lg input-focus focus:border-indigo-500 focus:ring-indigo-500"
+                                   pattern="[0-9]" />
+                        </div>
+                    </div>
+
+                    <div class="pt-3">
+                        <button type="submit"
+                                class="w-full gradient-bg-btn text-white py-4 px-6 rounded-lg font-medium text-lg hover:opacity-90 transition focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                            Verify Account
+                        </button>
+                    </div>
+                </form>
+
+                <div class="mt-6 text-center text-base text-gray-500">
+                    <p>
+                        Didn't receive the code?
+                        <a href="#" class="text-blue-600 font-medium hover:text-red-500">Resend Code</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="p-6">
+        <div class="container mx-auto px-4 text-center text-gray-500 text-sm">
+            <p>© 2023 Alumni Network. All rights reserved.</p>
+            <div class="mt-2 flex justify-center space-x-4">
+                <a href="#" class="hover:text-indigo-600">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="#" class="hover:text-indigo-600">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="hover:text-indigo-600">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="#" class="hover:text-indigo-600">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const inputs = document.querySelectorAll('input[type="text"]');
+            const form = document.getElementById("verificationForm");
+
+            // Auto-focus and move between inputs
+            inputs.forEach((input, index) => {
+                input.addEventListener("input", (e) => {
+                    if (e.target.value.length === 1) {
+                        if (index < inputs.length - 1) {
+                            inputs[index + 1].focus();
+                        }
+                    }
+                });
+
+                input.addEventListener("keydown", (e) => {
+                    if (e.key === "Backspace" && e.target.value === "" && index > 0) {
+                        inputs[index - 1].focus();
+                    }
+                });
+            });
+
+            //For demo only
+            document
+                .getElementById("ver_Form")
+                .addEventListener("submit", function (e) {
+                    e.preventDefault();
+                    window.location.href = "dsply_dsh_brd.aspx";
+                });
+
+
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|d:\\studies\\full-stack-course\\uni_alumni_(full)\\full_web\\alumni_eru\\alumni_eru\\dsply_dsh_brd.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|solutionrelative:alumni_eru\\dsply_dsh_brd.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|d:\\studies\\full-stack-course\\uni_alumni_(full)\\full_web\\alumni_eru\\alumni_eru\\dsply_dsh_brd.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|solutionrelative:alumni_eru\\dsply_dsh_brd.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\alumni_eru\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|solutionrelative:alumni_eru\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\alumni_eru\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|solutionrelative:alumni_eru\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|d:\\studies\\full-stack-course\\uni_alumni_(full)\\full_web\\alumni_eru\\alumni_eru\\db_link.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|solutionrelative:alumni_eru\\db_link.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\alumni_eru\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|solutionrelative:alumni_eru\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\alumni_eru\\dsh_brd.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|solutionrelative:alumni_eru\\dsh_brd.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|d:\\studies\\full-stack-course\\uni_alumni_(full)\\full_web\\alumni_eru\\alumni_eru\\exprnc_entry.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|solutionrelative:alumni_eru\\exprnc_entry.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|d:\\studies\\full-stack-course\\uni_alumni_(full)\\full_web\\alumni_eru\\alumni_eru\\exprnc_entry.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|solutionrelative:alumni_eru\\exprnc_entry.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\alumni_eru\\prsnl_info.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|solutionrelative:alumni_eru\\prsnl_info.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\alumni_eru\\reg.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|solutionrelative:alumni_eru\\reg.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|d:\\studies\\full-stack-course\\uni_alumni_(full)\\full_web\\alumni_eru\\alumni_eru\\verification.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|solutionrelative:alumni_eru\\verification.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\alumni_eru\\prsnl_info.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|solutionrelative:alumni_eru\\prsnl_info.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\alumni_eru\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|solutionrelative:alumni_eru\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\alumni_eru\\reg.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{C7959FEE-EF7F-4C2B-BF65-AFA8E42EECD8}|Alumni_ERU\\Alumni_ERU.csproj|solutionrelative:alumni_eru\\reg.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "index.aspx",
+              "DocumentMoniker": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\index.aspx",
+              "RelativeDocumentMoniker": "Alumni_ERU\\index.aspx",
+              "ToolTip": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\index.aspx",
+              "RelativeToolTip": "Alumni_ERU\\index.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-05T15:31:44.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "reg.aspx",
+              "DocumentMoniker": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\reg.aspx",
+              "RelativeDocumentMoniker": "Alumni_ERU\\reg.aspx",
+              "ToolTip": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\reg.aspx",
+              "RelativeToolTip": "Alumni_ERU\\reg.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-06T17:24:05.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "dsh_brd.html",
+              "DocumentMoniker": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\dsh_brd.html",
+              "RelativeDocumentMoniker": "Alumni_ERU\\dsh_brd.html",
+              "ToolTip": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\dsh_brd.html",
+              "RelativeToolTip": "Alumni_ERU\\dsh_brd.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMBAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-09-08T20:34:30.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "prsnl_info.aspx",
+              "DocumentMoniker": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\prsnl_info.aspx",
+              "RelativeDocumentMoniker": "Alumni_ERU\\prsnl_info.aspx",
+              "ToolTip": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\prsnl_info.aspx",
+              "RelativeToolTip": "Alumni_ERU\\prsnl_info.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-08T21:55:53.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "exprnc_entry.aspx",
+              "DocumentMoniker": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\exprnc_entry.aspx",
+              "RelativeDocumentMoniker": "Alumni_ERU\\exprnc_entry.aspx",
+              "ToolTip": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\exprnc_entry.aspx",
+              "RelativeToolTip": "Alumni_ERU\\exprnc_entry.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-09T14:35:32.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dsply_dsh_brd.aspx",
+              "DocumentMoniker": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\dsply_dsh_brd.aspx",
+              "RelativeDocumentMoniker": "Alumni_ERU\\dsply_dsh_brd.aspx",
+              "ToolTip": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\dsply_dsh_brd.aspx",
+              "RelativeToolTip": "Alumni_ERU\\dsply_dsh_brd.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-09T18:33:44.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\style.css",
+              "RelativeDocumentMoniker": "Alumni_ERU\\style.css",
+              "ToolTip": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\style.css",
+              "RelativeToolTip": "Alumni_ERU\\style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-21T08:53:40.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\Web.config",
+              "RelativeDocumentMoniker": "Alumni_ERU\\Web.config",
+              "ToolTip": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\Web.config",
+              "RelativeToolTip": "Alumni_ERU\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-06T22:25:53.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DB_Link.cs",
+              "DocumentMoniker": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\DB_Link.cs",
+              "RelativeDocumentMoniker": "Alumni_ERU\\DB_Link.cs",
+              "ToolTip": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\DB_Link.cs",
+              "RelativeToolTip": "Alumni_ERU\\DB_Link.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwLkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T22:19:06.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "index.aspx.cs",
+              "DocumentMoniker": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\index.aspx.cs",
+              "RelativeDocumentMoniker": "Alumni_ERU\\index.aspx.cs",
+              "ToolTip": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\index.aspx.cs",
+              "RelativeToolTip": "Alumni_ERU\\index.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T21:18:42.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "reg.aspx.cs",
+              "DocumentMoniker": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\reg.aspx.cs",
+              "RelativeDocumentMoniker": "Alumni_ERU\\reg.aspx.cs",
+              "ToolTip": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\reg.aspx.cs",
+              "RelativeToolTip": "Alumni_ERU\\reg.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T21:11:19.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "verification.html",
+              "DocumentMoniker": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\verification.html",
+              "RelativeDocumentMoniker": "Alumni_ERU\\verification.html",
+              "ToolTip": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\verification.html",
+              "RelativeToolTip": "Alumni_ERU\\verification.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-09-09T14:04:51.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "prsnl_info.aspx.cs",
+              "DocumentMoniker": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\prsnl_info.aspx.cs",
+              "RelativeDocumentMoniker": "Alumni_ERU\\prsnl_info.aspx.cs",
+              "ToolTip": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\prsnl_info.aspx.cs",
+              "RelativeToolTip": "Alumni_ERU\\prsnl_info.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T22:18:34.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "exprnc_entry.aspx.cs",
+              "DocumentMoniker": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\exprnc_entry.aspx.cs",
+              "RelativeDocumentMoniker": "Alumni_ERU\\exprnc_entry.aspx.cs",
+              "ToolTip": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\exprnc_entry.aspx.cs",
+              "RelativeToolTip": "Alumni_ERU\\exprnc_entry.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T14:52:47.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dsply_dsh_brd.aspx.cs",
+              "DocumentMoniker": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\dsply_dsh_brd.aspx.cs",
+              "RelativeDocumentMoniker": "Alumni_ERU\\dsply_dsh_brd.aspx.cs",
+              "ToolTip": "D:\\Studies\\Full-Stack-Course\\Uni_Alumni_(full)\\Full_Web\\Alumni_ERU\\Alumni_ERU\\dsply_dsh_brd.aspx.cs",
+              "RelativeToolTip": "Alumni_ERU\\dsply_dsh_brd.aspx.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAmwJcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T18:51:02.685Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

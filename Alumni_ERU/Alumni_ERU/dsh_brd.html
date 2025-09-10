@@ -1,0 +1,335 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ERU Alumni Portal - Welcome</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="icon" type="image/x-icon" href="resources/logo_bare.ico" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-main">
+    <div class="bg-main" id="main">
+        <!-- Navigation Bar -->
+        <nav class="bg-nav shadow-xl fixed top-0 left-0 right-0 z-50">
+            <div class="max-w-7xl mx-auto px-6 w-full">
+                <div class="flex justify-between items-center w-full">
+                    <!-- Logo -->
+                    <div class="flex-shrink-0">
+                        <a href="https://lms.eru.edu.eg"
+                           class="flex items-center py-1 px-2 group">
+                            <img src="resources/logo_bare.png"
+                                 alt="ERU Logo"
+                                 class="h-20 w-20 transform transition-transform duration-300 group-hover:rotate-12" />
+                            <span class="font-bold text-white text-xl tracking-tight">Egyptian Russian University</span>
+                        </a>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <div class="md:hidden">
+                        <button class="outline-none mobile-menu-button">
+                            <svg class="w-6 h-6 text-white"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 viewBox="0 0 24 24"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round"
+                                      stroke-linejoin="round"
+                                      stroke-width="2"
+                                      d="M4 6h16M4 12h16M4 18h16"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <!-- Desktop Navbar -->
+                    <div class="hidden md:flex space-x-4">
+                        <a href="dsply_dsh_brd.aspx"
+                           class="py-4 px-2 text-white hover:text-blue-200 transition duration-300 flex items-center">
+                            <i class="fas fa-tachometer-alt text-xl mr-1"></i>
+                            <span class="font-medium">Dashboard</span>
+                        </a>
+                        <a href="#"
+                           class="py-4 px-2 text-white hover:text-blue-200 transition duration-300 flex items-center relative">
+                            <i class="fas fa-bell text-xl mr-1"></i>
+                            <span class="font-medium">Notifications</span>
+                            <span class="absolute top-2 right-0 bg-red-500 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">3</span>
+                        </a>
+                        <a href="index.aspx"
+                           class="py-4 px-2 text-white hover:text-red-300 transition duration-300 flex items-center">
+                            <i class="fas fa-sign-out-alt text-xl mr-1"></i>
+                            <span class="font-medium">Logout</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Mobile Menu -->
+            <div class="hidden mobile-menu mt-20">
+                <ul class="">
+                    <li>
+                        <a href="prsnl_info.aspx"
+                           class="block text-sm px-2 py-4 text-white hover:bg-blue-600 hover:text-white transition duration-300 flex items-center">
+                            <i class="fas fa-user-circle mr-2"></i> Profile
+                        </a>
+                    </li>
+                    <li>
+                        <a href="dsply_dsh_brd.aspx"
+                           class="block text-sm px-2 py-4 text-white hover:bg-blue-600 hover:text-white transition duration-300 flex items-center">
+                            <i class="fas fa-tachometer-alt mr-2"></i> Dashboard
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#"
+                           class="block text-sm px-2 py-4 text-white hover:bg-blue-600 hover:text-white transition duration-300 flex items-center">
+                            <i class="fas fa-bell mr-2"></i> Notifications
+                            <span class="ml-auto bg-red-500 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">3</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index.aspx"
+                           class="block text-sm px-2 py-4 text-white hover:bg-red-600 hover:text-white transition duration-300 flex items-center">
+                            <i class="fas fa-sign-out-alt mr-2"></i> Logout
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="container mx-auto px-4 py-8 mt-24">
+            <!-- Stats Section -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <!-- Total Alumni -->
+                <div class="stat-card bg-white rounded-xl shadow-md p-6 flex flex-col items-center">
+                    <div class="text-5xl font-bold text-black-600 mb-2">2,543</div>
+                    <div class="text-gray-500 text-lg font-bold">Total Alumni</div>
+                    <div class="mt-4 w-full bg-gray-200 rounded-full h-2.5">
+                        <div class="gradient-bg-line h-2.5 rounded-full"
+                             style="width: 100%"></div>
+                    </div>
+                </div>
+
+                <!-- New Graduates -->
+                <div class="stat-card bg-white rounded-xl shadow-md p-6 flex flex-col items-center">
+                    <div class="text-5xl font-bold text-black-600 mb-2">156</div>
+                    <div class="text-gray-500 text-lg font-bold">New Graduates</div>
+                    <div class="mt-4 w-full bg-gray-200 rounded-full h-2.5">
+                        <div class="gradient-bg-line h-2.5 rounded-full"
+                             style="width: 60%"></div>
+                    </div>
+                </div>
+
+                <!-- Employment Rate -->
+                <div class="stat-card bg-white rounded-xl shadow-md p-6 flex flex-col items-center">
+                    <div class="text-5xl font-bold text-black-600 mb-2">89%</div>
+                    <div class="text-gray-500 text-lg font-bold">Employment Rate</div>
+                    <div class="mt-4 w-full bg-gray-200 rounded-full h-2.5">
+                        <div class="gradient-bg-line h-2.5 rounded-full"
+                             style="width: 89%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Section -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Personal Information -->
+                <div class="feature-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 rounded-full bg-indigo-100 flex items-center justify-center text-indigo-600 text-xl mr-4">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold">Personal Information</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">
+                            Update your identification details and keep your profile
+                            current.
+                        </p>
+                        <button id="update-info"
+                                class="w-full gradient-bg-btn text-white py-2 rounded-lg hover:bg-indigo-700 transition">
+                            Update Information
+                        </button>
+                    </div>
+                    <div class="bg-indigo-50 px-6 py-4 text-indigo-600 text-sm">
+                        <i class="fas fa-info-circle mr-2"></i> Last updated 3 days ago
+                    </div>
+                </div>
+
+                <!-- Academic Information -->
+                <div class="feature-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center text-green-600 text-xl mr-4">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold">Academic Information</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">
+                            Manage your educational background and academic achievements.
+                        </p>
+                        <button id="view-records"
+                                class="w-full gradient-bg-btn text-white py-2 rounded-lg hover:bg-green-700 transition">
+                            View Records
+                        </button>
+                    </div>
+                    <div class="bg-green-50 px-6 py-4 text-green-600 text-sm">
+                        <i class="fas fa-info-circle mr-2"></i> Complete your profile to
+                        100%
+                    </div>
+                </div>
+
+                <!-- Work Experience -->
+                <div class="feature-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-xl mr-4">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold">Work Experience</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">
+                            Track your professional journey and career milestones.
+                        </p>
+                        <br />
+                        <button id="add-experience"
+                                class="w-full gradient-bg-btn text-white py-2 rounded-lg hover:bg-blue-700 transition">
+                            Add Experience
+                        </button>
+                    </div>
+                    <div class="bg-blue-50 px-6 py-4 text-blue-600 text-sm">
+                        <i class="fas fa-info-circle mr-2"></i> 5 positions added
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activity Section -->
+            <div class="mt-12 bg-white rounded-xl shadow-md overflow-hidden">
+                <div class="p-6 border-b border-gray-200">
+                    <h2 class="text-xl font-semibold flex items-center">
+                        <i class="fas fa-history mr-3 text-indigo-600"></i> Recent
+                        Activity
+                    </h2>
+                </div>
+                <div class="divide-y divide-gray-200">
+                    <div class="p-6 flex items-start">
+                        <div class="w-10 h-10 rounded-full bg-indigo-100 flex items-center justify-center text-indigo-600 mr-4">
+                            <i class="fas fa-user-edit"></i>
+                        </div>
+                        <div>
+                            <p class="font-medium">You updated your profile information</p>
+                            <p class="text-gray-500 text-sm">2 hours ago</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex items-start">
+                        <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 mr-4">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div>
+                            <p class="font-medium">
+                                New alumni from Computer Science department
+                            </p>
+                            <p class="text-gray-500 text-sm">1 day ago</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex items-start">
+                        <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 mr-4">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div>
+                            <p class="font-medium">
+                                You added a new work experience at TechCorp
+                            </p>
+                            <p class="text-gray-500 text-sm">3 days ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4 bg-gray-50 text-center">
+                    <button class="text-black-600 font-medium hover:text-red-800 transition">
+                        View All Activity <i class="fas fa-arrow-right ml-2"></i>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="p-6">
+            <div class="container mx-auto px-4 text-center text-gray-500 text-sm">
+                <p>© 2023 Alumni Network. All rights reserved.</p>
+                <div class="mt-2 flex justify-center space-x-4">
+                    <a href="#" class="hover:text-indigo-600">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" class="hover:text-indigo-600">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="hover:text-indigo-600">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="#" class="hover:text-indigo-600">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Mobile menu toggle functionality
+        const mobileMenuButton = document.querySelector(".mobile-menu-button");
+        const mobileMenu = document.querySelector(".mobile-menu");
+
+        mobileMenuButton.addEventListener("click", function () {
+            mobileMenu.classList.toggle("hidden");
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener("click", function (event) {
+            if (
+                !mobileMenuButton.contains(event.target) &&
+                !mobileMenu.contains(event.target)
+            ) {
+                mobileMenu.classList.add("hidden");
+            }
+        });
+
+        // Simple animation for stat cards on page load
+        document.addEventListener("DOMContentLoaded", function () {
+            const statCards = document.querySelectorAll(".stat-card");
+            statCards.forEach((card, index) => {
+                setTimeout(() => {
+                    card.style.opacity = "1";
+                    card.style.transform = "translateY(0)";
+                }, index * 100);
+            });
+
+            // Initially set opacity to 0 and position for animation
+            statCards.forEach((card) => {
+                card.style.opacity = "0";
+                card.style.transform = "translateY(20px)";
+                card.style.transition = "opacity 0.5s ease, transform 0.5s ease";
+            });
+        });
+
+        //Button Functionalty
+        document
+            .getElementById("update-info")
+            .addEventListener("click", function (e) {
+                e.preventDefault();
+                window.location.href = "prsnl_info.aspx";
+            });
+
+        document
+            .getElementById("view-records")
+            .addEventListener("click", function (e) {
+                e.preventDefault();
+                window.location.href = "dsply_dsh_brd.aspx";
+            });
+
+        document
+            .getElementById("add-experience")
+            .addEventListener("click", function (e) {
+                e.preventDefault();
+                window.location.href = "exprnc_entry.aspx";
+            });
+    </script>
+</body>
+</html>
